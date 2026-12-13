@@ -1,6 +1,6 @@
 number = int (input("Enter a number :"))
 
-if number %2 =! 0:
+if number %2 != 0:
  print("This number is negative.")
 elif number %2 == 0:
  print("This number is positive.")
